@@ -1,9 +1,8 @@
 # Mini-Proyecto PHP — Estructuras de Control, Validación y Buenas Prácticas
 
-> Autor(es): [Tu Nombre] — [Compañero/a]
-> Curso: [Nombre del curso] — [Profesor/a]
-> Fecha: [dd/mm/aaaa]
-> Licencia sugerida: MIT
+> Autor(es): Carlos Delgado — Mauricio Parra
+> Curso: Ingeniería Web — Irina Fong
+> Fecha: 13-oct-2025
 
 ## Tabla de Contenido
 
