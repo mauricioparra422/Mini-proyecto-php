@@ -1257,13 +1257,3 @@ backLink('index.php');
 
 ---
 
-## Notas y mejoras futuras
-
-* Añadir en `p2.php` un bloque visible con `while` para completar el set de estructuras.
-* Unificar nombres de variables a camelCase completo (`$presupuestoTotal`) para estética y consistencia.
-* Internacionalización: permitir `,` como separador decimal (configurar `locale` o reemplazar comas antes de validar).
-* Tests automáticos (PHPUnit) para validar funciones de `Utils`.
-* Separar CSS a un archivo `assets/styles.css` si el proyecto crece.
-
-
-¿Quieres que convierta este README en una versión con **índice clicable** (Markdown TOC generado) y agregue un **anexo de “guion de exposición”** con frases exactas para cada diapositiva? Puedo extenderlo con esa sección si lo necesitas.
